@@ -1,4 +1,7 @@
-## Hi there 👋
+#meow
+
+Email: angelinat@uchicago.edu
+Linkedin: www.linkedin.com/in/angelinat319
 
 <!--
 **angelinatan319/angelinatan319** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
