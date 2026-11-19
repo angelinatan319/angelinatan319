@@ -1,7 +1,13 @@
-#meow
+# Meow
 
-Email: angelinat@uchicago.edu
-Linkedin: www.linkedin.com/in/angelinat319
+2nd-year UChicago student studying CS and DA.
+
+## Connect with me
+
+Email. angelinat@uchicago.edu  
+LinkedIn. [Angelina Tan](www.linkedin.com/in/angelinat319)
+
+
 
 <!--
 **angelinatan319/angelinatan319** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
