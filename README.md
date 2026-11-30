@@ -1,6 +1,6 @@
 # Meow
 
-2nd-year UChicago student studying CS and DA.
+2nd-year UChicago student studying CS and Data Science!.
 
 ## Connect with me
 
